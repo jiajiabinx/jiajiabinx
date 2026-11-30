@@ -8,9 +8,10 @@ My name is Jia, and I am a Columbia U-trained computer scientist / AI data engin
 
 ## 🛠 Before
 
+- **Faire.** I ran the flywheel growth strategy for Faire.com
 - **Alibaba.** I ran the US buyer strategy for Alibaba.com.
-- **[Shamiri Health](https://www.shamirihealth.com/), technical co-founder.** ...
-- **Nomura, equity derivatives trader.** ...
+- **[Shamiri Health](https://www.shamirihealth.com/), technical co-founder.** Work published https://humanfactors.jmir.org/2026/1/e79107
+- **Nomura, equity derivatives trader.** 
   
 - 👯 Some other fun things that I have done
   1. [Recylcomatron](https://github.com/jiajiabinx/recylcomatron) Robotics project - made a robot that can use computer vision to sort garbage
