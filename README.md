@@ -4,7 +4,7 @@ My name is Jia, and I am a Columbia U-trained computer scientist / AI data engin
 
 ## 🌱 Now
 
-- **[Butter AI](https://trybutter.ai/).** I am building Butter, a marketplace where working businesses sell their real-world data directly to AI labs. We turn raw footage into datasets, with personal details blurred and a signed media release behind every recording.
+- **[Butter AI](https://trybutter.ai/).** I am building Butter, a marketplace where working businesses can sell their real-world data directly to AI labs
 
 ## 🛠 Before
 
