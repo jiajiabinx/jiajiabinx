@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-My name is Jia, and I am a Columbia U-trained computer scientist / AI data engineer. I graduated from Williams College with a BA in Applied Mathmatics and Economics. I am interested in NLP, ML, and multimodal LLM with a focus on narrative textual data and semantics processing
+My name is Jia, and I am a Columbia U-trained computer scientist / AI data engineer. I graduated from Williams College with a BA in Applied Mathmatics and Economics. I am interested in multimodal LLM with a focus on narrative textual data and semantics processing
 
 ## 🌱 Now
 
